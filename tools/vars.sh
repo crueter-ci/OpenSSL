@@ -5,7 +5,7 @@
 # In some projects you will want to fetch latest from gh/fj api
 
 export TAG=4.1.1
-export COMMIT=e6d19b7ea8
+export COMMIT=e6d19b7ea82019f3b12f1dc6c291e4d7bda36e39
 
 export PRETTY_NAME="OpenSSL"
 export FILENAME="openssl"
