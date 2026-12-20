@@ -99,7 +99,7 @@ jobs:
           msystem: ${{ matrix.arch == 'amd64' && 'ucrt64' || 'clangarm64' }}
           update: true
           install: >-
-            git make tar curl
+            git make tar curl perl
           pacboy: >-
             toolchain:p
 
